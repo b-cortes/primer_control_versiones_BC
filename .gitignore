@@ -1,6 +1,5 @@
 
 /lib
-*.class
 *.md
 /Tonterias
 /Manuales/*.pdf
